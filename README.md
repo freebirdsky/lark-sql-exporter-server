@@ -1,1 +1,0 @@
-# lark-sql-exporter-server
